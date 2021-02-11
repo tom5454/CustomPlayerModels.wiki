@@ -21,6 +21,6 @@ Ctrl+Y Redo
 ## In-Game Controls (Keybindings)
 Gestures Menu (defualt G): 
 ![Image: Gestures Menu](https://github.com/tom5454/CustomPlayerModels/blob/master/screenshots/gestures_menu.png)  
-Control custom animations, setup quick access keybindings.
-Quick Access 1-6: Quick Access Keybindings for custom animations
-Toggle Rendering: Toggle Custom Model rendering on/off.
+Control custom animations, setup quick access keybindings.  
+Quick Access 1-6: Quick Access Keybindings for custom animations  
+Toggle Rendering: Toggle Custom Model rendering on/off.  
