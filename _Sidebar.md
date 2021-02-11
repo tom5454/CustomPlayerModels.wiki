@@ -5,3 +5,6 @@ Customizable Player Models Wiki
 * [Using Templates](https://github.com/tom5454/CustomPlayerModels/wiki/Templates)
 * [Exporting Models](https://github.com/tom5454/CustomPlayerModels/wiki/Exporting)
 * [Creating Animations](https://github.com/tom5454/CustomPlayerModels/wiki/Animations)
+* Controls
+  * [Editor](https://github.com/tom5454/CustomPlayerModels/wiki/Controls#editor-controls)
+  * [In-Game](https://github.com/tom5454/CustomPlayerModels/wiki/Controls#in-game-controls-keybindings)
