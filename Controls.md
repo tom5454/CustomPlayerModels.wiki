@@ -10,4 +10,17 @@ Hold alt to increment/decrement by 0.01
 Hold alt+shift to increment/decrement by 0.001  
 Hold ctrl+shift to increment/decrement by 100  
 
-## In-Game Controls
+### Image Editor
+Ctrl+click to pick hovered color.
+
+### Editor
+Ctrl+Z Undo
+Ctrl+Y Redo
+(may not work on certain keyboard layouts in 1.15+)
+
+## In-Game Controls (Keybindings)
+Gestures Menu (defualt G): 
+![Image: Gestures Menu](https://github.com/tom5454/CustomPlayerModels/blob/master/screenshots/gestures_menu.png)  
+Control custom animations, setup quick access keybindings.
+Quick Access 1-6: Quick Access Keybindings for custom animations
+Toggle Rendering: Toggle Custom Model rendering on/off.
