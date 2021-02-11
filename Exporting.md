@@ -15,5 +15,6 @@ Press OK to finish the export.
 
 After exporting upload the exported skin file as your Minecraft skin, using your Minecraft Launcher, or the Minecraft website.
 The model data is written into unused space on the skin so it won't show up if you don't have the mod installed.
+If the launcher says unable to load skin then try restarting it.
 
 The model will load for everybody who has the mod installed on multiplayer servers.
