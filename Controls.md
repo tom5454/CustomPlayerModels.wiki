@@ -24,3 +24,6 @@ Gestures Menu (defualt G):
 Control custom animations, setup quick access keybindings.  
 Quick Access 1-6: Quick Access Keybindings for custom animations  
 Toggle Rendering: Toggle Custom Model rendering on/off.  
+
+### Setting up quick access
+Hover over the selected pose or gesture and press the quick access button to bind it.
