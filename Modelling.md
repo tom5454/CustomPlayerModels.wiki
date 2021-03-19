@@ -16,3 +16,5 @@ Mirror: mirror the texture.
 
 Mode:  
 Parts can have a solid color, or a [custom texture](https://github.com/tom5454/CustomPlayerModels/wiki/Texturing).  
+
+Vanilla parts can be duplicated: Right-click/Duplicate. (v0.0.10a+)  
