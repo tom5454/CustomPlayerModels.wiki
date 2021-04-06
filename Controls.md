@@ -1,6 +1,7 @@
 ## Editor Controls
 ### Camera:
-Hold the Middle mouse button to rotate the view. Hold Shift+Middle mouse button to pan the view.
+Hold the Middle mouse button to rotate the view. Hold Shift+Middle mouse button to pan the view.  
+Can be changed to right click in Edit/Settings.
 
 ### Spinners:
 ![Image: Spinner](https://github.com/tom5454/CustomPlayerModels/blob/master/screenshots/spinner.png)  
@@ -16,7 +17,6 @@ Ctrl+click to pick hovered color.
 ### Editor
 Ctrl+Z Undo
 Ctrl+Y Redo
-(may not work on certain keyboard layouts in 1.15+)
 
 ## In-Game Controls (Keybindings)
 Gestures Menu (defualt G): 
