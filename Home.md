@@ -4,6 +4,7 @@
 * [Using Templates](https://github.com/tom5454/CustomPlayerModels/wiki/Templates)
 * [Exporting Models](https://github.com/tom5454/CustomPlayerModels/wiki/Exporting)
 * [Creating Animations](https://github.com/tom5454/CustomPlayerModels/wiki/Animations)
+* [Animated Textures](https://github.com/tom5454/CustomPlayerModels/wiki/Animated-Textures)
 * [Using Blockbench](https://github.com/tom5454/CustomPlayerModels/tree/master/Blockbench)
 
 ## Loading your custom model
