@@ -9,3 +9,4 @@ Customizable Player Models Wiki
 * Controls
   * [Editor](https://github.com/tom5454/CustomPlayerModels/wiki/Controls#editor-controls)
   * [In-Game](https://github.com/tom5454/CustomPlayerModels/wiki/Controls#in-game-controls-keybindings)
+  * [/cpm command](https://github.com/tom5454/CustomPlayerModels/wiki/The--cpm-command)
