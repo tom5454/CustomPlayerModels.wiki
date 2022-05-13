@@ -9,3 +9,6 @@
 
 ## Loading your custom model
 To load your custom model you have to [export the model as a skin file](https://github.com/tom5454/CustomPlayerModels/wiki/Exporting) and upload it as your Minecraft skin. The mod writes the model into unused space on the skin file.
+
+### Developing an addon
+[API Documentation(Alpha)](https://github.com/tom5454/CustomPlayerModels/wiki/API-documentation)
