@@ -1,3 +1,5 @@
+**Templates are buggy and outdated, don't use them.**
+
 ## Using Templates
 Templates are pre-made models, which can be added to your player model.  
 Templates can be imported using Edit/Add Template.  
