@@ -66,3 +66,6 @@ A: Export your model as a model file, and use the Models menu accessible from th
 
 ### Q: How to use the skin changer
 A: You can choose Export and Upload when exporting, or in the editor under Edit/Models select a model and press Upload Skin. Note this only works if you are not in-game. 
+
+### Q: Can I use Blockbench?
+A: Yes, with the plugin: [Using Blockbench](https://github.com/tom5454/CustomPlayerModels/tree/master/Blockbench).
