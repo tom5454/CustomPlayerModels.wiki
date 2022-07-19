@@ -4,6 +4,9 @@ A: Yes: [Forge on CF](https://www.curseforge.com/minecraft/mc-mods/custom-player
 ### Q: Does the mod work in servers?
 A: This is a client side mod. That means anyone with the mod can see your models but without it cant.
 
+### Q: Does this project/model work on my Minecraft version?
+A: Yes, projects and models work across all supported Minecraft versions.
+
 ### Q: Where is the model editor?
 A: On the top left of the screen. You do NOT need to download a third party program.
 
