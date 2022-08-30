@@ -1,4 +1,4 @@
-Compatibility animations:
+Integration animations:
 - [Speaking](#speaking)
 - [First Person View](#first-person-view)
 
