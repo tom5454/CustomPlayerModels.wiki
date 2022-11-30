@@ -7,6 +7,8 @@
 * [Upload](#upload)
 * [Delete](#delete)
 * [Update](#update)
+* [Browser Login](#browser-login)
+* [Error Messages](#error-messages)
 
 API url: `https://paste.tom5454.com/`  
 Full implenetation in Java: [PasteClient in CPM](https://github.com/tom5454/CustomPlayerModels/blob/master/CustomPlayerModels/src/shared/java/com/tom/cpm/shared/paste/PasteClient.java)  
@@ -99,6 +101,17 @@ POST request required
 Post body: paste content  
 Response: (JSON)  
 	Empty JSON on success
+	
+### Browser Login
+URL: `api/browser_login`
+HTTP headers:  
+ * Session: <session id from connect>  
+ 
+Auth required  
+Response: (JSON)  
+ * id: browser login token valid for 1 minute, usable with `/login.html?id=<id>` site
+ 
+Note: Currently Not Yet Implemented!
  
 ### Error messages
 Respose: (JSON)  
