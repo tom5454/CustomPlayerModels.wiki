@@ -8,6 +8,9 @@
 * [Delete](#delete)
 * [Update](#update)
 * [Browser Login](#browser-login)
+* [App Login](#app-login)
+* [App Check](#app-check)
+* [App Token Request](#app-token-request)
 * [Error Messages](#error-messages)
 
 API url: `https://paste.tom5454.com/`  
@@ -109,10 +112,36 @@ HTTP headers:
  
 Auth required  
 Response: (JSON)  
- * id: browser login token valid for 1 minute, usable with `/login.html?id=<id>` site
+ * id: browser login token valid for 5 minutes, usable with `/login.html?id=<id>` site
+
+### App Login
+URL: `api/app_login`
+HTTP headers:  
+ * AppID: <application id>  
  
-Note: Currently Not Yet Implemented!
+Response: (JSON)  
+ * id: application login token valid for 5 minutes, usable with `/auth.html?id=<id>` site
  
+### App Check
+URL: `api/app_check`
+HTTP headers:  
+ * AppID: <application id> 
+ * Session: <id from app login>
+ 
+Response: (JSON)  
+ * id: paste application token
+or
+ * empty JSON if not authorized yet
+ 
+### App Token Request
+URL: `api/app_token_req`
+HTTP headers:  
+ * AppID: <application id> 
+ * Session: <id from app login>
+ 
+Response: (JSON)  
+ * id: paste session token usable with [List](#list), [Upload](#upload), [Delete](#delete), [Update](#update)
+
 ### Error messages
 Respose: (JSON)  
  * error: Human readable error message
