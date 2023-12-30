@@ -3,11 +3,11 @@
 ### Supported mods
 
 #### Pehkui (1.14+)
-Player size, health, movement, and various attributes can be scaled:
+Player size, health, movement, and various attributes can be scaled:  
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pehkui), [Modrinth](https://modrinth.com/mod/pehkui)  
 
 #### Chiseled Me
-Only on 1.10.2 and 1.12.2
+Only on 1.10.2 and 1.12.2  
 Only supports Entity Scaling  
 [Chiseled Me](https://www.curseforge.com/minecraft/mc-mods/chiseled-me)  
 
