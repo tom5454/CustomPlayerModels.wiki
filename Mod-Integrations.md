@@ -1,5 +1,5 @@
 Integration animations:
-- [Scaling](https://github.com/tom5454/CustomPlayerModels/wiki/scaling)
+- [Scaling](https://github.com/tom5454/CustomPlayerModels/wiki/Scaling)
 - [Voice Animations](#voice-animations)
 - [First Person View](#first-person-view)
 - [VR Animations](#vr-animations)
