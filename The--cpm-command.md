@@ -1,4 +1,8 @@
 # The `/cpm` command
+
+> [!NOTE]
+> This is the server-side CPM command see the client-side `/cpmclient` command [here](https://github.com/tom5454/CustomPlayerModels/wiki/The--cpmclient-command)
+
 ### Subcommands:
 * [setskin](#setskin)
 * [safety](#safety)
@@ -16,7 +20,8 @@ Flags:
 * -r: Reset model, remove server set model
 
 Target: the player to set the model to  
-Base64 model: model exported with the Base64 option.
+Base64 model: model exported with the Base64 option.  
+See: [Base64 exports](https://github.com/tom5454/CustomPlayerModels/wiki/Exporting#base64)
 
 ## safety
 Subcommands:

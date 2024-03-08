@@ -5,14 +5,26 @@
 
 ### Attribute Scaling
 CPM can apply some scaling settings using [attributes](https://minecraft.wiki/w/Attribute). See the list below for the supported attributes per Minecraft version:  
-| Minecraft Version | Entity Scaling | Motion Scale | Step Height | Flight Speed | Reach | Attack Knockback | Attack Damage Scale | Defense Scale | Health | Mob Visibility | Knockback Resist Scale | 
-| --- |  --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1.7 - 1.8 | No | Yes | No | No | No | No | Yes | No | Yes | Yes | Yes |
-| 1.10 | No | Yes | No | No | No | No | Yes | Yes | Yes | Yes | Yes |
-| 1.12 | No | Yes | No | Yes | Yes | No | Yes | Yes | Yes | Yes | Yes |
-| 1.14 - 1.17 | No | Yes | No | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
-| 1.18 - 1.20.4 | No | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
-| 1.20.5 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| Scaling Option | 1.7 - 1.8 | 1.10 | 1.12 | 1.14 - 1.17 | 1.18 - 1.20.4 | 1.20.5 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Entity Scaling |  No | No | No | No | No | Yes |
+| Motion Scale |  Yes | Yes | Yes | Yes | Yes | Yes |
+| Step Height |  No | No | No | No | Yes | Yes |
+| Flight Speed |  No | No | Yes | Yes | Yes | Yes |
+| Fall Damage Scale |  No | No | No | No | No | Yes |
+| Reach |  No | No | Yes | Yes | Yes | Yes |
+| Mining Speed |  No | No | No | No | No | Yes |
+| Attack Speed |  No | Yes | Yes | Yes | Yes | Yes |
+| Attack Knockback |  No | No | No | Yes | Yes | Yes |
+| Attack Damage Scale |  Yes | Yes | Yes | Yes | Yes | Yes |
+| Defense Scale |  No | Yes | Yes | Yes | Yes | Yes |
+| Health |  Yes | Yes | Yes | Yes | Yes | Yes |
+| Mob Visibility |  Yes | Yes | Yes | Yes | Yes | Yes |
+| Jump Height |  No | No | No | No | No | Yes |
+| Knockback Resist Scale |  Yes | Yes | Yes | Yes | Yes | Yes |
+| Safe Fall Distance Scale |  No | No | No | No | No | Yes |
+| Scaling Option | 1.7 - 1.8 | 1.10 | 1.12 | 1.14 - 1.17 | 1.18 - 1.20.4 | 1.20.5 |
+
 Method name: `attribute`  
 
 ### Supported mods
