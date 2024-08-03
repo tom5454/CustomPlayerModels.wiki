@@ -1,7 +1,8 @@
 自定义玩家模型 Wiki
+
 [English](https://github.com/tom5454/CustomPlayerModels/wiki/Home), [简体中文 (中国大陆)](https://github.com/tom5454/CustomPlayerModels/wiki/Home-zh-CN)
 
-* [主页](https://github.com/tom5454/CustomPlayerModels/wiki)
+* [主页](https://github.com/tom5454/CustomPlayerModels/wiki/Home-zh-CN)
 * [快速开始指南](https://github.com/tom5454/CustomPlayerModels/wiki/FirstStartGuide-zh-CN)
 * [常见问题](https://github.com/tom5454/CustomPlayerModels/wiki/FAQ-zh-CN)
 * 创建模型

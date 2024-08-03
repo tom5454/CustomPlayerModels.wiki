@@ -20,7 +20,7 @@
 ### 手动
 > [!NOTE]
 > This chapter may be out of date.
-> See the English version of this page: [Here](https://github.com/tom5454/CustomPlayerModels/wiki/API-documentation)
+> See the English version of this page: [Here](https://github.com/tom5454/CustomPlayerModels/wiki/API-documentation#manual)
 
 从 [Releases](https://github.com/tom5454/CustomPlayerModels/releases/tag/0.4.0a) 下载 api
 并将其放入您的模组项目文件夹中。
@@ -57,7 +57,7 @@ repositories {
 #### 最新版本
 > [!NOTE]
 > This chapter may be out of date.
-> See the English version of this page: [Here](https://github.com/tom5454/CustomPlayerModels/wiki/API-documentation)
+> See the English version of this page: [Here](https://github.com/tom5454/CustomPlayerModels/wiki/API-documentation#latest-versions)
 
 API 版本： ![API 版本徽章](https://img.shields.io/maven-metadata/v?color=forestgreen&label=release&metadataUrl=https%3A%2F%2Fraw.githubusercontent.com%2Ftom5454%2Fmaven%2Fmain%2Fcom%2Ftom5454%2Fcpm%2FCustomPlayerModels-API%2Fmaven-metadata.xml)
 

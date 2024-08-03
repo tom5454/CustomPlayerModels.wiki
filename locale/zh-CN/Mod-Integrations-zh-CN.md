@@ -31,10 +31,6 @@
 <a name="osc-protocol"/>
 
 ## OSC协议
-> [!NOTE]
-> This chapter may be out of date.
-> See the English version of this page: [Here](https://github.com/tom5454/CustomPlayerModels/wiki/Mod-Integrations)
-
 您可以设置眼睛/面部跟踪动画、基于心率的动画或 Streamdeck 上的按钮等。 
 [Wiki页面](https://github.com/tom5454/CustomPlayerModels/wiki/OSC-Setup-zh-CN)  
 或者使用支持 OSC 的外部程序设置自定义脚本。 [使用 OSC 编写脚本](https://github.com/tom5454/CustomPlayerModels/wiki/OSC-Setup-zh-CN#scripting)
