@@ -6,7 +6,7 @@
 U、V：左上角纹理坐标
 Tex大小：纹理大小乘数：将所有纹理坐标相乘。
 
-模型纹理对齐： 
+模型纹理对齐：  
 ![图片：模型纹理](https://github.com/tom5454/CustomPlayerModels/wiki/images/part_texture.png)  
 
 重新加载：从磁盘重新加载打开的纹理/从保存位置重新加载纹理（使用“皮肤设置”/“保存皮肤”保存）。

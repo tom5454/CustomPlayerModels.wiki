@@ -3,7 +3,7 @@
 
 # CPM Api 文档
 目录：
-* [开始](#开始) ([版本](#latest-versions))
+* [开始](#setup) ([版本](#latest-versions))
 * [创建你的插件](#create-your-plugin)
 * [客户端 API](#client-api)
 * [通用 API](#common-api)
@@ -19,8 +19,8 @@
 
 ### 手动
 > [!NOTE]
-> This chapter may be out of date.
-> See the English version of this page: [Here](https://github.com/tom5454/CustomPlayerModels/wiki/API-documentation#manual)
+> 本章可能已过时。
+> 查看本页的英文版本：[跳转](https://github.com/tom5454/CustomPlayerModels/wiki/API-documentation#manual)
 
 从 [Releases](https://github.com/tom5454/CustomPlayerModels/releases/tag/0.4.0a) 下载 api
 并将其放入您的模组项目文件夹中。
@@ -56,8 +56,8 @@ repositories {
 
 #### 最新版本
 > [!NOTE]
-> This chapter may be out of date.
-> See the English version of this page: [Here](https://github.com/tom5454/CustomPlayerModels/wiki/API-documentation#latest-versions)
+> 本章可能已过时。
+> 查看本页的英文版本：[跳转](https://github.com/tom5454/CustomPlayerModels/wiki/API-documentation#latest-versions)
 
 API 版本： ![API 版本徽章](https://img.shields.io/maven-metadata/v?color=forestgreen&label=release&metadataUrl=https%3A%2F%2Fraw.githubusercontent.com%2Ftom5454%2Fmaven%2Fmain%2Fcom%2Ftom5454%2Fcpm%2FCustomPlayerModels-API%2Fmaven-metadata.xml)
 

@@ -58,7 +58,7 @@ Java示例代码：
 	String serverId = new BigInteger(mojangKey).toString(16);
 ```
 
-调用 [认证](#认证) 完成会话设置。
+调用 [认证](#authenticate) 完成会话设置。
 
 
 <a name="authenticate"/>
@@ -178,7 +178,7 @@ HTTP 报头：
  * Session：<应用程序登录的 ID>
  
 响应：（JSON） 
- * id：粘贴可用于[列表](#列表)、[上传](#上传)、[删除](#删除)、[更新](#更新)的会话令牌
+ * id：粘贴可用于[列表](#list)、[上传](#upload)、[删除](#delete)、[更新](#update)的会话令牌
 
 
 <a name="error-messages"/>
