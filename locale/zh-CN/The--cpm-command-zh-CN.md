@@ -1,3 +1,7 @@
+> [!NOTE]
+> 此页面缺少源中的一些章节。
+> 查看此页面的英文版本：[跳转](https://github.com/tom5454/CustomPlayerModels/wiki/The--cpm-command)
+
 
 <a name="the-cpm-command"/>
 
@@ -89,6 +93,10 @@ Base64模型：使用Base64选项导出的模型。
 <a name="scaling"/>
 
 ## scaling
+> [!NOTE]
+> 本章可能已过时。
+> 查看本页的英文版本：[跳转](https://github.com/tom5454/CustomPlayerModels/wiki/The--cpm-command#scaling)
+
 用法：`/cpm scaling <缩放选项>`  
 子命令：
 * [limit](#scaling-limit)
